@@ -51,7 +51,7 @@ Clone this repository into your ComfyUI custom nodes folder:
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/kayselmecnun/yolo_bbox_coordinates.git
+git clone https://github.com/kayselmecnun/ComfyUI-Ultralytics-YOLO-BBOX-Coordinates.git
 ```
 
 Restart ComfyUI.
